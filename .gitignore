@@ -1,0 +1,34 @@
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+.env/
+.env.*
+
+# 日志文件
+*.log
+
+# 临时文件
+*.swp
+*.swo
+*.swn
+
+# 编辑器或 IDE 文件（可按需增加）
+.idea/
+.vscode/
+
+# 打包或分发文件
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints（如果有使用）
+.ipynb_checkpoints/
